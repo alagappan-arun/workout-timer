@@ -2,8 +2,7 @@
 
 A free, ad-free interval timer for Tabata and HIIT workouts. It runs in any browser, with nothing to install.
 
-- **Live site (GitHub Pages):** https://alagappan-arun.github.io/workout-timer/
-- **Claude version:** https://claude.ai/artifact/HVpZfnmxjowrkperPtKWpb
+**Open it:** https://claude.ai/artifact/HVpZfnmxjowrkperPtKWpb
 
 ## Features
 
@@ -21,7 +20,7 @@ Recovery replaces the rest after the last set of each cycle. Nothing follows the
 
 ## Use it on iPhone
 
-1. Open the live site in Safari.
+1. Open the link above in Safari.
 2. Tap Share, then **Add to Home Screen**.
 3. Turn the silent switch off so you can hear the beeps and voice.
 
@@ -35,6 +34,3 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server 8000
 ```
 
-## Deploy
-
-In the repository, go to **Settings → Pages → Deploy from a branch → `main` / root → Save**.
